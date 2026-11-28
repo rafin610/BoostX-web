@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "BOOST X — Your device. Your game. Your advantage.",
+      "hasCanvas": false,
+      "bodyTextLen": 4482,
+      "bodyTextHash": "cdb0acd4304ff839547591a69279062eabdf8d201521d8ee11c7060d1b20f7e1",
+      "bodyTextPrefix": "Skip to content BOOST X Features About Preview Download VERSION ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "BOOST X — Your device. Your game. Your advantage.",
+      "hasCanvas": false,
+      "bodyTextLen": 4461,
+      "bodyTextHash": "ce25086bdce1d7c6836d70cd730afa5cb034553500b4bf05373e5feddc1d69ce",
+      "bodyTextPrefix": "Skip to content Download Open menu VERSION 1.0.0 · ANDROID 8.0+ ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
