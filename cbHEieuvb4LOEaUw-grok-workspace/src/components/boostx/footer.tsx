@@ -34,8 +34,10 @@ export function Footer() {
             <li>Screen capture — triggered only when you tap screenshot or screen record.</li>
           </ul>
           <p className="muted">
-            Network checks ping only the server host you choose. Shizuku integration is optional.
-            This website serves the APK directly and embeds no analytics or tracking backend.
+            Network checks ping only the server host you choose, and Shizuku integration is
+            optional. Optional anonymous usage &amp; error diagnostics can be turned off anytime in
+            Tools and never log installed apps or personal data. This website serves the APK
+            directly and embeds no analytics or tracking backend.
           </p>
         </div>
 

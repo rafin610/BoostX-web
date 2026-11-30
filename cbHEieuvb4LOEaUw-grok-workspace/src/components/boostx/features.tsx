@@ -1,3 +1,4 @@
+import { latestRelease } from "@/config/release";
 import { Reveal } from "./motion";
 
 const FEATURES = [
@@ -39,7 +40,7 @@ export function Features() {
       <div className="feature-layout">
         <Reveal className="feature-intro">
           <p className="eyebrow">Features</p>
-          <h2 className="title">What 1.0.0 actually does.</h2>
+          <h2 className="title">What {latestRelease.versionName} actually does.</h2>
           <p className="muted feature-lead">
             Every control built into the shipping Android companion — transparent, reversible, and
             grounded in real system tools.

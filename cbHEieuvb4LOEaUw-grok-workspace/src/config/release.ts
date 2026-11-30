@@ -23,20 +23,20 @@ const configuredUrl = import.meta.env.VITE_BOOSTX_APK_URL;
 const apkUrl =
   typeof configuredUrl === "string" && configuredUrl.trim().length > 0
     ? configuredUrl.trim()
-    : "/releases/BoostX-1.0.0.apk";
+    : "/releases/BoostX-1.1.0.apk";
 
 export const releases: readonly Release[] = [
   {
-    versionName: "1.0.0",
-    versionCode: 1,
+    versionName: "1.1.0",
+    versionCode: 2,
     packageName: "com.boostx.app",
-    sizeBytes: 2_220_331,
-    sizeLabel: "2.22 MB",
-    minSdk: 26,
-    minAndroidLabel: "Android 8.0",
+    sizeBytes: 4_765_204,
+    sizeLabel: "4.77 MB",
+    minSdk: 29,
+    minAndroidLabel: "Android 10",
     targetSdk: 36,
     releaseDate: null,
-    fileName: "BoostX-1.0.0.apk",
+    fileName: "BoostX-1.1.0.apk",
     apkUrl,
   },
 ];

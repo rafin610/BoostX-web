@@ -11,7 +11,10 @@ const SPECS = [
   ["Minimum Android", `${latestRelease.minAndroidLabel} (API ${latestRelease.minSdk})`],
   ["Target SDK", `API ${latestRelease.targetSdk}`],
   ["Package ID", latestRelease.packageName],
-  ["Release info", latestRelease.releaseDate ?? "Initial 1.0.0 build · No release date stamped"],
+  [
+    "Release info",
+    latestRelease.releaseDate ?? `Release ${latestRelease.versionName} · No release date stamped`,
+  ],
 ] as const;
 
 const INSTALL_STEPS = [
@@ -48,7 +51,7 @@ export function Download() {
 
           <div className="download-trust">
             <Shield className="download-trust-icon" aria-hidden="true" />
-            <span>Direct APK · No account · No ads · No telemetry tracking</span>
+            <span>Direct APK · No account · No ads · Opt-out diagnostics</span>
           </div>
 
           <ol className="install-steps">

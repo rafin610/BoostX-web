@@ -24,7 +24,7 @@ const REASONS = [
     num: "04",
     icon: Cpu,
     title: "Offline-first & permission-light",
-    body: "No account sign-in, no ads, and no cloud tracking. Games, profiles, and play sessions stay stored locally on your device, and any permission you skip only turns off that single tool.",
+    body: "No account sign-in and no ads. Games, profiles, and play sessions stay stored locally on your device, optional anonymous diagnostics can be turned off anytime in Tools, and any permission you skip only turns off that single tool.",
   },
 ] as const;
 

@@ -30,8 +30,8 @@ export function About() {
           </p>
           <p className="muted about-copy">
             Memory, battery, temperature, and ping are read from real system sources. Nothing here
-            fabricates a frame rate, and nothing attempts hardware overclocking. Everything works
-            offline, and every optional permission can be skipped without breaking the rest.
+            fabricates a frame rate, and nothing attempts hardware overclocking. Core optimization
+            works offline, and every optional permission can be skipped without breaking the rest.
           </p>
         </Reveal>
 

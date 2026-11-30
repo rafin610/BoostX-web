@@ -2,7 +2,7 @@ import { i as __toESM } from "../_runtime.mjs";
 import { K as require_react, b as require_jsx_runtime } from "../_libs/@tanstack/react-router+[...].mjs";
 import { a as Plus, c as Cpu, d as ArrowDownToLine, f as ArrowDownRight, i as RotateCcw, l as ChevronRight, n as Shield, o as Gauge, r as ShieldCheck, s as Download, u as ChevronLeft } from "../_libs/lucide-react.mjs";
 import { a as useScroll, c as AnimatePresence, i as useMotionValue, n as useTransform, o as motion, r as useSpring, s as MotionConfig, t as useReducedMotion } from "../_libs/framer-motion+[...].mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/routes-Dt8ChEnJ.js
+//#region node_modules/.nitro/vite/services/ssr/assets/routes-DQBcDTVN.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_runtime = require_jsx_runtime();
 var EASE_CINEMATIC = [
@@ -149,7 +149,7 @@ function About() {
 				}),
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
 					className: "muted about-copy",
-					children: "Memory, battery, temperature, and ping are read from real system sources. Nothing here fabricates a frame rate, and nothing attempts hardware overclocking. Everything works offline, and every optional permission can be skipped without breaking the rest."
+					children: "Memory, battery, temperature, and ping are read from real system sources. Nothing here fabricates a frame rate, and nothing attempts hardware overclocking. Core optimization works offline, and every optional permission can be skipped without breaking the rest."
 				})
 			] }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(motion.div, {
 				className: "about-statement",
@@ -169,17 +169,17 @@ function About() {
 	});
 }
 var latestRelease = [{
-	versionName: "1.0.0",
-	versionCode: 1,
+	versionName: "1.1.0",
+	versionCode: 2,
 	packageName: "com.boostx.app",
-	sizeBytes: 2220331,
-	sizeLabel: "2.22 MB",
-	minSdk: 26,
-	minAndroidLabel: "Android 8.0",
+	sizeBytes: 4765204,
+	sizeLabel: "4.77 MB",
+	minSdk: 29,
+	minAndroidLabel: "Android 10",
 	targetSdk: 36,
 	releaseDate: null,
-	fileName: "BoostX-1.0.0.apk",
-	apkUrl: "/releases/BoostX-1.0.0.apk"
+	fileName: "BoostX-1.1.0.apk",
+	apkUrl: "/releases/BoostX-1.1.0.apk"
 }][0];
 var SPECS = [
 	["Current version", `${latestRelease.versionName} (build ${latestRelease.versionCode})`],
@@ -187,7 +187,7 @@ var SPECS = [
 	["Minimum Android", `${latestRelease.minAndroidLabel} (API ${latestRelease.minSdk})`],
 	["Target SDK", `API ${latestRelease.targetSdk}`],
 	["Package ID", latestRelease.packageName],
-	["Release info", latestRelease.releaseDate ?? "Initial 1.0.0 build · No release date stamped"]
+	["Release info", latestRelease.releaseDate ?? `Release ${latestRelease.versionName} · No release date stamped`]
 ];
 var INSTALL_STEPS = [
 	"Download the verified APK directly to your Android phone.",
@@ -247,7 +247,7 @@ function Download$1() {
 						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Shield, {
 							className: "download-trust-icon",
 							"aria-hidden": "true"
-						}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "Direct APK · No account · No ads · No telemetry tracking" })]
+						}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "Direct APK · No account · No ads · Opt-out diagnostics" })]
 					}),
 					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("ol", {
 						className: "install-steps",
@@ -417,9 +417,13 @@ function Features() {
 						className: "eyebrow",
 						children: "Features"
 					}),
-					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h2", {
+					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("h2", {
 						className: "title",
-						children: "What 1.0.0 actually does."
+						children: [
+							"What ",
+							latestRelease.versionName,
+							" actually does."
+						]
 					}),
 					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
 						className: "muted feature-lead",
@@ -524,7 +528,7 @@ function Footer() {
 					] }),
 					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
 						className: "muted",
-						children: "Network checks ping only the server host you choose. Shizuku integration is optional. This website serves the APK directly and embeds no analytics or tracking backend."
+						children: "Network checks ping only the server host you choose, and Shizuku integration is optional. Optional anonymous usage & error diagnostics can be turned off anytime in Tools and never log installed apps or personal data. This website serves the APK directly and embeds no analytics or tracking backend."
 					})
 				]
 			}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
@@ -1469,7 +1473,7 @@ var REASONS = [
 		num: "04",
 		icon: Cpu,
 		title: "Offline-first & permission-light",
-		body: "No account sign-in, no ads, and no cloud tracking. Games, profiles, and play sessions stay stored locally on your device, and any permission you skip only turns off that single tool."
+		body: "No account sign-in and no ads. Games, profiles, and play sessions stay stored locally on your device, optional anonymous diagnostics can be turned off anytime in Tools, and any permission you skip only turns off that single tool."
 	}
 ];
 function WhyBoostX() {
